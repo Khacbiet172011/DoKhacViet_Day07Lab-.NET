@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ASP.NET core\\dkvDay03View\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{38B76143-2C41-4EAF-A5B5-A2E1F84B4148}|dkvDay03View\\dkvDay03View.csproj|d:\\asp.net core\\dkvday03view\\dkvday03view\\models\\viewcompoments\\dkvdemocompoments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38B76143-2C41-4EAF-A5B5-A2E1F84B4148}|dkvDay03View\\dkvDay03View.csproj|solutionrelative:dkvday03view\\models\\viewcompoments\\dkvdemocompoments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B76143-2C41-4EAF-A5B5-A2E1F84B4148}|dkvDay03View\\dkvDay03View.csproj|d:\\asp.net core\\dkvday03view\\dkvday03view\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38B76143-2C41-4EAF-A5B5-A2E1F84B4148}|dkvDay03View\\dkvDay03View.csproj|solutionrelative:dkvday03view\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B76143-2C41-4EAF-A5B5-A2E1F84B4148}|dkvDay03View\\dkvDay03View.csproj|d:\\asp.net core\\dkvday03view\\dkvday03view\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{38B76143-2C41-4EAF-A5B5-A2E1F84B4148}|dkvDay03View\\dkvDay03View.csproj|solutionrelative:dkvday03view\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B76143-2C41-4EAF-A5B5-A2E1F84B4148}|dkvDay03View\\dkvDay03View.csproj|d:\\asp.net core\\dkvday03view\\dkvday03view\\views\\shared\\_dkvleft.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{38B76143-2C41-4EAF-A5B5-A2E1F84B4148}|dkvDay03View\\dkvDay03View.csproj|solutionrelative:dkvday03view\\views\\shared\\_dkvleft.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B76143-2C41-4EAF-A5B5-A2E1F84B4148}|dkvDay03View\\dkvDay03View.csproj|d:\\asp.net core\\dkvday03view\\dkvday03view\\views\\shared\\_dkvfooter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{38B76143-2C41-4EAF-A5B5-A2E1F84B4148}|dkvDay03View\\dkvDay03View.csproj|solutionrelative:dkvday03view\\views\\shared\\_dkvfooter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B76143-2C41-4EAF-A5B5-A2E1F84B4148}|dkvDay03View\\dkvDay03View.csproj|d:\\asp.net core\\dkvday03view\\dkvday03view\\views\\shared\\_dkvnarbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{38B76143-2C41-4EAF-A5B5-A2E1F84B4148}|dkvDay03View\\dkvDay03View.csproj|solutionrelative:dkvday03view\\views\\shared\\_dkvnarbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B76143-2C41-4EAF-A5B5-A2E1F84B4148}|dkvDay03View\\dkvDay03View.csproj|d:\\asp.net core\\dkvday03view\\dkvday03view\\views\\dkvhome\\dkvviewif.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{38B76143-2C41-4EAF-A5B5-A2E1F84B4148}|dkvDay03View\\dkvDay03View.csproj|solutionrelative:dkvday03view\\views\\dkvhome\\dkvviewif.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B76143-2C41-4EAF-A5B5-A2E1F84B4148}|dkvDay03View\\dkvDay03View.csproj|d:\\asp.net core\\dkvday03view\\dkvday03view\\views\\dkvhome\\dkvviewloop.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{38B76143-2C41-4EAF-A5B5-A2E1F84B4148}|dkvDay03View\\dkvDay03View.csproj|solutionrelative:dkvday03view\\views\\dkvhome\\dkvviewloop.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B76143-2C41-4EAF-A5B5-A2E1F84B4148}|dkvDay03View\\dkvDay03View.csproj|d:\\asp.net core\\dkvday03view\\dkvday03view\\views\\dkvhome\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{38B76143-2C41-4EAF-A5B5-A2E1F84B4148}|dkvDay03View\\dkvDay03View.csproj|solutionrelative:dkvday03view\\views\\dkvhome\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B76143-2C41-4EAF-A5B5-A2E1F84B4148}|dkvDay03View\\dkvDay03View.csproj|d:\\asp.net core\\dkvday03view\\dkvday03view\\controllers\\dkvhomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38B76143-2C41-4EAF-A5B5-A2E1F84B4148}|dkvDay03View\\dkvDay03View.csproj|solutionrelative:dkvday03view\\controllers\\dkvhomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\ASP.NET core\\dkvDay03View\\dkvDay03View\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "dkvDay03View\\Models\\Category.cs",
+              "ToolTip": "D:\\ASP.NET core\\dkvDay03View\\dkvDay03View\\Models\\Category.cs",
+              "RelativeToolTip": "dkvDay03View\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T08:48:17.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "dkvDemoCompoments.cs",
+              "DocumentMoniker": "D:\\ASP.NET core\\dkvDay03View\\dkvDay03View\\Models\\ViewCompoments\\dkvDemoCompoments.cs",
+              "RelativeDocumentMoniker": "dkvDay03View\\Models\\ViewCompoments\\dkvDemoCompoments.cs",
+              "ToolTip": "D:\\ASP.NET core\\dkvDay03View\\dkvDay03View\\Models\\ViewCompoments\\dkvDemoCompoments.cs",
+              "RelativeToolTip": "dkvDay03View\\Models\\ViewCompoments\\dkvDemoCompoments.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T08:44:34.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_dkvLeft.cshtml",
+              "DocumentMoniker": "D:\\ASP.NET core\\dkvDay03View\\dkvDay03View\\Views\\Shared\\_dkvLeft.cshtml",
+              "RelativeDocumentMoniker": "dkvDay03View\\Views\\Shared\\_dkvLeft.cshtml",
+              "ToolTip": "D:\\ASP.NET core\\dkvDay03View\\dkvDay03View\\Views\\Shared\\_dkvLeft.cshtml",
+              "RelativeToolTip": "dkvDay03View\\Views\\Shared\\_dkvLeft.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T08:31:13.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_dkvFooter.cshtml",
+              "DocumentMoniker": "D:\\ASP.NET core\\dkvDay03View\\dkvDay03View\\Views\\Shared\\_dkvFooter.cshtml",
+              "RelativeDocumentMoniker": "dkvDay03View\\Views\\Shared\\_dkvFooter.cshtml",
+              "ToolTip": "D:\\ASP.NET core\\dkvDay03View\\dkvDay03View\\Views\\Shared\\_dkvFooter.cshtml",
+              "RelativeToolTip": "dkvDay03View\\Views\\Shared\\_dkvFooter.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAB6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T08:28:06.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_dkvNarBar.cshtml",
+              "DocumentMoniker": "D:\\ASP.NET core\\dkvDay03View\\dkvDay03View\\Views\\Shared\\_dkvNarBar.cshtml",
+              "RelativeDocumentMoniker": "dkvDay03View\\Views\\Shared\\_dkvNarBar.cshtml",
+              "ToolTip": "D:\\ASP.NET core\\dkvDay03View\\dkvDay03View\\Views\\Shared\\_dkvNarBar.cshtml",
+              "RelativeToolTip": "dkvDay03View\\Views\\Shared\\_dkvNarBar.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T07:37:30.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ASP.NET core\\dkvDay03View\\dkvDay03View\\Views\\dkvHome\\Index.cshtml",
+              "RelativeDocumentMoniker": "dkvDay03View\\Views\\dkvHome\\Index.cshtml",
+              "ToolTip": "D:\\ASP.NET core\\dkvDay03View\\dkvDay03View\\Views\\dkvHome\\Index.cshtml",
+              "RelativeToolTip": "dkvDay03View\\Views\\dkvHome\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T07:25:50.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "dkvViewLoop.cshtml",
+              "DocumentMoniker": "D:\\ASP.NET core\\dkvDay03View\\dkvDay03View\\Views\\dkvHome\\dkvViewLoop.cshtml",
+              "RelativeDocumentMoniker": "dkvDay03View\\Views\\dkvHome\\dkvViewLoop.cshtml",
+              "ToolTip": "D:\\ASP.NET core\\dkvDay03View\\dkvDay03View\\Views\\dkvHome\\dkvViewLoop.cshtml",
+              "RelativeToolTip": "dkvDay03View\\Views\\dkvHome\\dkvViewLoop.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T07:20:48.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "dkvViewIf.cshtml",
+              "DocumentMoniker": "D:\\ASP.NET core\\dkvDay03View\\dkvDay03View\\Views\\dkvHome\\dkvViewIf.cshtml",
+              "RelativeDocumentMoniker": "dkvDay03View\\Views\\dkvHome\\dkvViewIf.cshtml",
+              "ToolTip": "D:\\ASP.NET core\\dkvDay03View\\dkvDay03View\\Views\\dkvHome\\dkvViewIf.cshtml",
+              "RelativeToolTip": "dkvDay03View\\Views\\dkvHome\\dkvViewIf.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T07:14:24.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\ASP.NET core\\dkvDay03View\\dkvDay03View\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "dkvDay03View\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\ASP.NET core\\dkvDay03View\\dkvDay03View\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "dkvDay03View\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T07:10:11.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "dkvHomeController.cs",
+              "DocumentMoniker": "D:\\ASP.NET core\\dkvDay03View\\dkvDay03View\\Controllers\\dkvHomeController.cs",
+              "RelativeDocumentMoniker": "dkvDay03View\\Controllers\\dkvHomeController.cs",
+              "ToolTip": "D:\\ASP.NET core\\dkvDay03View\\dkvDay03View\\Controllers\\dkvHomeController.cs",
+              "RelativeToolTip": "dkvDay03View\\Controllers\\dkvHomeController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T07:01:15.038Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
